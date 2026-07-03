@@ -1,0 +1,20 @@
+# Flutter
+.dart_tool/
+.packages
+.pub/
+build/
+
+# VSCode
+.vscode/
+
+# Firebase
+firebase-debug.log
+
+# Node
+backend/node_modules/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
